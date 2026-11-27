@@ -1,5 +1,7 @@
 # cec2media
 
+- Superseded by [home-media-player](https://github.com/hurelhuyag/home-media-player/)
+
 You can build simple home media center using raspberry pi
 
 ## Features
